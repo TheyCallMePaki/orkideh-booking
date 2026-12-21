@@ -1,0 +1,2 @@
+ALTER TABLE "services" ADD COLUMN "max_active_per_phone" integer;--> statement-breakpoint
+ALTER TABLE "services" ADD CONSTRAINT "services_cap_positive" CHECK ("services"."max_active_per_phone" IS NULL OR "services"."max_active_per_phone" > 0);

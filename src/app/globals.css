@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../styles/fonts.css";
+
+/*
+ * No dark-mode media query here, deliberately — see src/styles/tokens.css.
+ * `color-scheme: light` in that file is what stops a phone set to dark from
+ * force-inverting native form controls.
+ */
+
+@theme inline {
+  --color-background: var(--ground);
+  --color-foreground: var(--ink);
+  --color-ground: var(--ground);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent-deep: var(--accent-deep);
+  --color-on-field: var(--on-field);
+  --color-link-line: var(--link-line);
+  --color-muted: var(--muted);
+  --color-placeholder: var(--placeholder);
+  --color-danger: var(--danger);
+  --radius-card: var(--radius);
+  --radius-card-lg: var(--radius-lg);
+}
+
+body {
+  background: var(--ground);
+  color: var(--ink);
+  font-family: 'Estedad', system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}

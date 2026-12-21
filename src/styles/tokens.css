@@ -1,0 +1,29 @@
+/*
+ * The lapis palette: #101d6b, option 1 of three Iliya compared on 2026-09-30 ("we do 1") after
+ * #200262 read "a little off" for a clinic that has to look trustworthy and professional. It
+ * replaces teal. The drawing is docs/booking-directions.html. The other shades are derived in OKLCH
+ * on the accent's hue: the deep bar and band 0.08 darker, near-white text on the field, greys at
+ * the teal palette's chroma. --on-field is the secondary text on the field and the deep bar; --muted
+ * is only for the 34px week numerals (large text, 3:1); --link-line underlines a body link;
+ * --placeholder is 4.5:1.
+ * No dark mode, on purpose: color-scheme light keeps a phone set to dark from inverting the inputs.
+ */
+:root {
+  color-scheme: light;
+  --ground: #fcfdfe;
+  --ink: #151923;
+  --soft: #545b6a;
+  --accent: #101d6b;
+  --accent-deep: #060c46;
+  --on-accent: #ffffff;
+  --on-field: #dee6fa;
+  --panel: #f5f7fb;
+  --line: #e6e9f0;
+  --line-strong: #7e8699;
+  --link-line: #aebad8;
+  --muted: #808695;
+  --placeholder: #676d7c;
+  --danger: #9b1c2e;
+  --radius: 10px;
+  --radius-lg: 14px;
+}

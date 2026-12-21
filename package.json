@@ -1,0 +1,52 @@
+{
+  "name": "orkideh",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:db": "tsx scripts/dev-db.ts",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "admin:add": "tsx scripts/admin-users.ts add",
+    "admin:remove": "tsx scripts/admin-users.ts remove",
+    "admin:list": "tsx scripts/admin-users.ts list",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "weight": "node checks/weight.mjs",
+    "check:actions": "node checks/admin-actions.mjs",
+    "smoke": "./checks/smoke.sh",
+    "shots": "./checks/shots.sh"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.2",
+    "jalaali-js": "^2.0.1",
+    "next": "16.3.4",
+    "postgres": "^3.4.9",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.8",
+    "@electric-sql/pglite-socket": "^0.2.11",
+    "@fontsource/estedad": "^5.3.0",
+    "@tailwindcss/postcss": "^4",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.1.1",
+    "drizzle-kit": "^0.31.10",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.0",
+    "jsdom": "^30.0.1",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.13",
+    "typescript": "^5",
+    "vitest": "^4.1.11"
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE "contacts" ADD COLUMN "national_id" varchar(10);--> statement-breakpoint
+CREATE UNIQUE INDEX "contacts_national_id_uniq" ON "contacts" USING btree ("national_id") WHERE "contacts"."national_id" is not null;
